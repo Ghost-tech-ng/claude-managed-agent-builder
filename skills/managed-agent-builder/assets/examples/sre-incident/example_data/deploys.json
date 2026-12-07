@@ -1,0 +1,23 @@
+[
+  {
+    "sha": "a1b2c3d",
+    "time": "2026-09-23T14:02:00Z",
+    "author": "bob",
+    "message": "Bump logging library to 4.2.1",
+    "service": "orders-api"
+  },
+  {
+    "sha": "e4f5a6b",
+    "time": "2026-09-24T02:14:00Z",
+    "author": "alice",
+    "message": "Refactor order summary builder",
+    "service": "orders-api"
+  },
+  {
+    "sha": "c7d8e9f",
+    "time": "2026-09-24T02:31:00Z",
+    "author": "carol",
+    "message": "Update README",
+    "service": "docs"
+  }
+]

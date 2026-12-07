@@ -1,0 +1,12 @@
+--- a/orders/summary.py
++++ b/orders/summary.py
+@@ -18,12 +18,16 @@ def build_order_summary(order_ids):
+-    rows = db.query("SELECT id, total, customer_id FROM orders WHERE id = ANY(%s)", (order_ids,))
+-    return [to_summary(r) for r in rows]
++    summaries = []
++    for oid in order_ids:
++        # refactor: fetch each order + its line items individually for "clarity"
++        order = db.query_one("SELECT id, total, customer_id FROM orders WHERE id = %s", (oid,))
++        items = db.query("SELECT sku, qty FROM line_items WHERE order_id = %s", (oid,))
++        summaries.append(to_summary(order, items))
++    return summaries

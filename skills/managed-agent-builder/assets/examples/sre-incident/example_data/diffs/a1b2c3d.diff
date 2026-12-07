@@ -1,0 +1,4 @@
+--- a/requirements.txt
++++ b/requirements.txt
+-logger==4.2.0
++logger==4.2.1

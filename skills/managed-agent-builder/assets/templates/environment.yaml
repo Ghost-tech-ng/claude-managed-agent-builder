@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=https://platform.claude.com/schemas/ant/beta/environment.json
+# Deploy with the CLI:  ant apply agent.md environment.yaml   (records IDs in claude-lock.json; commit that file)
+name: my-agent-env
+config:
+  type: cloud
+  networking:
+    type: limited
+    allowed_hosts: []
+    allow_package_managers: true   # required whenever `packages` is set
+  packages:
+    pip: []

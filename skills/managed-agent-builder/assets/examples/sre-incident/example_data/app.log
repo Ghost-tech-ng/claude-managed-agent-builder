@@ -1,0 +1,675 @@
+2026-09-24T02:30:00Z INFO  orders-api GET /orders/summary 200 224ms
+2026-09-24T02:30:08Z INFO  orders-api GET /orders/summary 200 219ms
+2026-09-24T02:30:16Z INFO  orders-api GET /orders/summary 200 235ms
+2026-09-24T02:30:24Z INFO  orders-api GET /orders/summary 200 94ms
+2026-09-24T02:30:32Z INFO  orders-api GET /orders/summary 200 239ms
+2026-09-24T02:30:40Z INFO  orders-api GET /orders/summary 200 148ms
+2026-09-24T02:30:48Z INFO  orders-api GET /orders/summary 200 111ms
+2026-09-24T02:30:56Z INFO  orders-api GET /orders/summary 200 97ms
+2026-09-24T02:31:04Z INFO  orders-api GET /orders/summary 200 100ms
+2026-09-24T02:31:12Z INFO  orders-api GET /orders/summary 200 124ms
+2026-09-24T02:31:20Z INFO  orders-api GET /orders/summary 200 182ms
+2026-09-24T02:31:28Z INFO  orders-api GET /orders/summary 200 116ms
+2026-09-24T02:31:36Z INFO  orders-api GET /orders/summary 200 186ms
+2026-09-24T02:31:44Z INFO  orders-api GET /orders/summary 200 205ms
+2026-09-24T02:31:52Z INFO  orders-api GET /orders/summary 200 232ms
+2026-09-24T02:32:00Z INFO  orders-api GET /orders/summary 200 102ms
+2026-09-24T02:32:08Z INFO  orders-api GET /orders/summary 200 94ms
+2026-09-24T02:32:16Z INFO  orders-api GET /orders/summary 200 226ms
+2026-09-24T02:32:24Z INFO  orders-api GET /orders/summary 200 152ms
+2026-09-24T02:32:32Z INFO  orders-api GET /orders/summary 200 215ms
+2026-09-24T02:32:40Z INFO  orders-api GET /orders/summary 200 157ms
+2026-09-24T02:32:48Z INFO  orders-api GET /orders/summary 200 90ms
+2026-09-24T02:32:56Z INFO  orders-api GET /orders/summary 200 206ms
+2026-09-24T02:33:04Z INFO  orders-api GET /orders/summary 200 107ms
+2026-09-24T02:33:12Z INFO  orders-api GET /orders/summary 200 218ms
+2026-09-24T02:33:20Z INFO  orders-api GET /orders/summary 200 227ms
+2026-09-24T02:33:28Z INFO  orders-api GET /orders/summary 200 113ms
+2026-09-24T02:33:36Z INFO  orders-api GET /orders/summary 200 224ms
+2026-09-24T02:33:44Z INFO  orders-api GET /orders/summary 200 106ms
+2026-09-24T02:33:52Z INFO  orders-api GET /orders/summary 200 211ms
+2026-09-24T02:34:00Z INFO  orders-api GET /orders/summary 200 154ms
+2026-09-24T02:34:08Z INFO  orders-api GET /orders/summary 200 109ms
+2026-09-24T02:34:16Z INFO  orders-api GET /orders/summary 200 157ms
+2026-09-24T02:34:24Z INFO  orders-api GET /orders/summary 200 150ms
+2026-09-24T02:34:32Z INFO  orders-api GET /orders/summary 200 142ms
+2026-09-24T02:34:40Z INFO  orders-api GET /orders/summary 200 149ms
+2026-09-24T02:34:48Z INFO  orders-api GET /orders/summary 200 207ms
+2026-09-24T02:34:56Z INFO  orders-api GET /orders/summary 200 216ms
+2026-09-24T02:35:04Z INFO  orders-api GET /orders/summary 200 187ms
+2026-09-24T02:35:12Z INFO  orders-api GET /orders/summary 200 109ms
+2026-09-24T02:35:20Z INFO  orders-api GET /orders/summary 200 212ms
+2026-09-24T02:35:28Z INFO  orders-api GET /orders/summary 200 163ms
+2026-09-24T02:35:36Z INFO  orders-api GET /orders/summary 200 101ms
+2026-09-24T02:35:44Z INFO  orders-api GET /orders/summary 200 140ms
+2026-09-24T02:35:52Z INFO  orders-api GET /orders/summary 200 109ms
+2026-09-24T02:36:00Z INFO  orders-api GET /orders/summary 200 127ms
+2026-09-24T02:36:08Z INFO  orders-api GET /orders/summary 200 174ms
+2026-09-24T02:36:16Z INFO  orders-api GET /orders/summary 200 155ms
+2026-09-24T02:36:24Z INFO  orders-api GET /orders/summary 200 167ms
+2026-09-24T02:36:32Z INFO  orders-api GET /orders/summary 200 235ms
+2026-09-24T02:36:40Z INFO  orders-api GET /orders/summary 200 124ms
+2026-09-24T02:36:48Z INFO  orders-api GET /orders/summary 200 93ms
+2026-09-24T02:36:56Z INFO  orders-api GET /orders/summary 200 213ms
+2026-09-24T02:37:04Z INFO  orders-api GET /orders/summary 200 105ms
+2026-09-24T02:37:12Z INFO  orders-api GET /orders/summary 200 214ms
+2026-09-24T02:37:20Z INFO  orders-api GET /orders/summary 200 158ms
+2026-09-24T02:37:28Z INFO  orders-api GET /orders/summary 200 115ms
+2026-09-24T02:37:36Z INFO  orders-api GET /orders/summary 200 145ms
+2026-09-24T02:37:44Z INFO  orders-api GET /orders/summary 200 215ms
+2026-09-24T02:37:52Z INFO  orders-api GET /orders/summary 200 164ms
+2026-09-24T02:38:00Z INFO  orders-api GET /orders/summary 200 222ms
+2026-09-24T02:38:08Z INFO  orders-api GET /orders/summary 200 163ms
+2026-09-24T02:38:16Z INFO  orders-api GET /orders/summary 200 208ms
+2026-09-24T02:38:24Z INFO  orders-api GET /orders/summary 200 209ms
+2026-09-24T02:38:32Z INFO  orders-api GET /orders/summary 200 209ms
+2026-09-24T02:38:40Z INFO  orders-api GET /orders/summary 200 120ms
+2026-09-24T02:38:48Z INFO  orders-api GET /orders/summary 200 230ms
+2026-09-24T02:38:56Z INFO  orders-api GET /orders/summary 200 141ms
+2026-09-24T02:39:04Z INFO  orders-api GET /orders/summary 200 169ms
+2026-09-24T02:39:12Z INFO  orders-api GET /orders/summary 200 111ms
+2026-09-24T02:39:20Z INFO  orders-api GET /orders/summary 200 211ms
+2026-09-24T02:39:28Z INFO  orders-api GET /orders/summary 200 94ms
+2026-09-24T02:39:36Z INFO  orders-api GET /orders/summary 200 164ms
+2026-09-24T02:39:44Z INFO  orders-api GET /orders/summary 200 207ms
+2026-09-24T02:39:52Z INFO  orders-api GET /orders/summary 200 109ms
+2026-09-24T02:40:00Z INFO  orders-api GET /orders/summary 200 219ms
+2026-09-24T02:40:08Z INFO  orders-api GET /orders/summary 200 205ms
+2026-09-24T02:40:16Z INFO  orders-api GET /orders/summary 200 158ms
+2026-09-24T02:40:24Z INFO  orders-api GET /orders/summary 200 189ms
+2026-09-24T02:40:32Z INFO  orders-api GET /orders/summary 200 143ms
+2026-09-24T02:40:40Z INFO  orders-api GET /orders/summary 200 143ms
+2026-09-24T02:40:48Z INFO  orders-api GET /orders/summary 200 109ms
+2026-09-24T02:40:56Z INFO  orders-api GET /orders/summary 200 238ms
+2026-09-24T02:41:04Z INFO  orders-api GET /orders/summary 200 113ms
+2026-09-24T02:41:12Z INFO  orders-api GET /orders/summary 200 126ms
+2026-09-24T02:41:20Z INFO  orders-api GET /orders/summary 200 224ms
+2026-09-24T02:41:28Z INFO  orders-api GET /orders/summary 200 157ms
+2026-09-24T02:41:36Z INFO  orders-api GET /orders/summary 200 182ms
+2026-09-24T02:41:44Z INFO  orders-api GET /orders/summary 200 123ms
+2026-09-24T02:41:52Z INFO  orders-api GET /orders/summary 200 220ms
+2026-09-24T02:42:00Z INFO  orders-api GET /orders/summary 200 161ms
+2026-09-24T02:42:08Z INFO  orders-api GET /orders/summary 200 118ms
+2026-09-24T02:42:16Z INFO  orders-api GET /orders/summary 200 183ms
+2026-09-24T02:42:24Z INFO  orders-api GET /orders/summary 200 149ms
+2026-09-24T02:42:32Z INFO  orders-api GET /orders/summary 200 217ms
+2026-09-24T02:42:40Z INFO  orders-api GET /orders/summary 200 214ms
+2026-09-24T02:42:48Z INFO  orders-api GET /orders/summary 200 190ms
+2026-09-24T02:42:56Z INFO  orders-api GET /orders/summary 200 96ms
+2026-09-24T02:43:04Z INFO  orders-api GET /orders/summary 200 130ms
+2026-09-24T02:43:12Z INFO  orders-api GET /orders/summary 200 90ms
+2026-09-24T02:43:20Z INFO  orders-api GET /orders/summary 200 215ms
+2026-09-24T02:43:28Z INFO  orders-api GET /orders/summary 200 205ms
+2026-09-24T02:43:36Z INFO  orders-api GET /orders/summary 200 193ms
+2026-09-24T02:43:44Z INFO  orders-api GET /orders/summary 200 167ms
+2026-09-24T02:43:52Z INFO  orders-api GET /orders/summary 200 126ms
+2026-09-24T02:44:00Z INFO  orders-api GET /orders/summary 200 196ms
+2026-09-24T02:44:08Z INFO  orders-api GET /orders/summary 200 178ms
+2026-09-24T02:44:16Z INFO  orders-api GET /orders/summary 200 186ms
+2026-09-24T02:44:24Z INFO  orders-api GET /orders/summary 200 170ms
+2026-09-24T02:44:32Z INFO  orders-api GET /orders/summary 200 120ms
+2026-09-24T02:44:40Z INFO  orders-api GET /orders/summary 200 174ms
+2026-09-24T02:44:48Z INFO  orders-api GET /orders/summary 200 90ms
+2026-09-24T02:44:56Z INFO  orders-api GET /orders/summary 200 173ms
+2026-09-24T02:45:04Z INFO  orders-api GET /orders/summary 200 176ms
+2026-09-24T02:45:12Z INFO  orders-api GET /orders/summary 200 191ms
+2026-09-24T02:45:20Z INFO  orders-api GET /orders/summary 200 120ms
+2026-09-24T02:45:28Z INFO  orders-api GET /orders/summary 200 140ms
+2026-09-24T02:45:36Z INFO  orders-api GET /orders/summary 200 93ms
+2026-09-24T02:45:44Z INFO  orders-api GET /orders/summary 200 164ms
+2026-09-24T02:45:52Z INFO  orders-api GET /orders/summary 200 154ms
+2026-09-24T02:46:00Z INFO  orders-api GET /orders/summary 200 185ms
+2026-09-24T02:46:08Z INFO  orders-api GET /orders/summary 200 106ms
+2026-09-24T02:46:16Z INFO  orders-api GET /orders/summary 200 190ms
+2026-09-24T02:46:24Z INFO  orders-api GET /orders/summary 200 189ms
+2026-09-24T02:46:32Z INFO  orders-api GET /orders/summary 200 240ms
+2026-09-24T02:46:40Z INFO  orders-api GET /orders/summary 200 109ms
+2026-09-24T02:46:48Z INFO  orders-api GET /orders/summary 200 182ms
+2026-09-24T02:46:56Z INFO  orders-api GET /orders/summary 200 199ms
+2026-09-24T02:47:04Z INFO  orders-api GET /orders/summary 200 160ms
+2026-09-24T02:47:12Z INFO  orders-api GET /orders/summary 200 102ms
+2026-09-24T02:47:20Z INFO  orders-api GET /orders/summary 200 161ms
+2026-09-24T02:47:28Z INFO  orders-api GET /orders/summary 200 116ms
+2026-09-24T02:47:36Z INFO  orders-api GET /orders/summary 200 103ms
+2026-09-24T02:47:44Z INFO  orders-api GET /orders/summary 200 163ms
+2026-09-24T02:47:52Z INFO  orders-api GET /orders/summary 200 128ms
+2026-09-24T02:48:00Z INFO  orders-api GET /orders/summary 200 153ms
+2026-09-24T02:48:08Z INFO  orders-api GET /orders/summary 200 158ms
+2026-09-24T02:48:16Z INFO  orders-api GET /orders/summary 200 201ms
+2026-09-24T02:48:24Z INFO  orders-api GET /orders/summary 200 220ms
+2026-09-24T02:48:32Z INFO  orders-api GET /orders/summary 200 170ms
+2026-09-24T02:48:40Z INFO  orders-api GET /orders/summary 200 138ms
+2026-09-24T02:48:48Z INFO  orders-api GET /orders/summary 200 185ms
+2026-09-24T02:48:56Z INFO  orders-api GET /orders/summary 200 199ms
+2026-09-24T02:49:04Z INFO  orders-api GET /orders/summary 200 97ms
+2026-09-24T02:49:12Z INFO  orders-api GET /orders/summary 200 192ms
+2026-09-24T02:49:20Z INFO  orders-api GET /orders/summary 200 231ms
+2026-09-24T02:49:28Z INFO  orders-api GET /orders/summary 200 230ms
+2026-09-24T02:49:36Z INFO  orders-api GET /orders/summary 200 142ms
+2026-09-24T02:49:44Z INFO  orders-api GET /orders/summary 200 110ms
+2026-09-24T02:49:52Z INFO  orders-api GET /orders/summary 200 102ms
+2026-09-24T02:50:00Z INFO  orders-api GET /orders/summary 200 195ms
+2026-09-24T02:50:08Z INFO  orders-api GET /orders/summary 200 205ms
+2026-09-24T02:50:16Z INFO  orders-api GET /orders/summary 200 125ms
+2026-09-24T02:50:24Z INFO  orders-api GET /orders/summary 200 163ms
+2026-09-24T02:50:32Z INFO  orders-api GET /orders/summary 200 214ms
+2026-09-24T02:50:40Z INFO  orders-api GET /orders/summary 200 102ms
+2026-09-24T02:50:48Z INFO  orders-api GET /orders/summary 200 230ms
+2026-09-24T02:50:56Z INFO  orders-api GET /orders/summary 200 122ms
+2026-09-24T02:51:04Z INFO  orders-api GET /orders/summary 200 133ms
+2026-09-24T02:51:12Z INFO  orders-api GET /orders/summary 200 210ms
+2026-09-24T02:51:20Z INFO  orders-api GET /orders/summary 200 196ms
+2026-09-24T02:51:28Z INFO  orders-api GET /orders/summary 200 177ms
+2026-09-24T02:51:36Z INFO  orders-api GET /orders/summary 200 162ms
+2026-09-24T02:51:44Z INFO  orders-api GET /orders/summary 200 166ms
+2026-09-24T02:51:52Z INFO  orders-api GET /orders/summary 200 155ms
+2026-09-24T02:52:00Z INFO  orders-api GET /orders/summary 200 156ms
+2026-09-24T02:52:08Z INFO  orders-api GET /orders/summary 200 193ms
+2026-09-24T02:52:16Z INFO  orders-api GET /orders/summary 200 151ms
+2026-09-24T02:52:24Z INFO  orders-api GET /orders/summary 200 167ms
+2026-09-24T02:52:32Z INFO  orders-api GET /orders/summary 200 213ms
+2026-09-24T02:52:40Z INFO  orders-api GET /orders/summary 200 232ms
+2026-09-24T02:52:48Z INFO  orders-api GET /orders/summary 200 190ms
+2026-09-24T02:52:56Z INFO  orders-api GET /orders/summary 200 120ms
+2026-09-24T02:53:04Z INFO  orders-api GET /orders/summary 200 132ms
+2026-09-24T02:53:12Z INFO  orders-api GET /orders/summary 200 131ms
+2026-09-24T02:53:20Z INFO  orders-api GET /orders/summary 200 109ms
+2026-09-24T02:53:28Z INFO  orders-api GET /orders/summary 200 143ms
+2026-09-24T02:53:36Z INFO  orders-api GET /orders/summary 200 218ms
+2026-09-24T02:53:44Z INFO  orders-api GET /orders/summary 200 217ms
+2026-09-24T02:53:52Z INFO  orders-api GET /orders/summary 200 230ms
+2026-09-24T02:54:00Z INFO  orders-api GET /orders/summary 200 146ms
+2026-09-24T02:54:08Z INFO  orders-api GET /orders/summary 200 205ms
+2026-09-24T02:54:16Z INFO  orders-api GET /orders/summary 200 175ms
+2026-09-24T02:54:24Z INFO  orders-api GET /orders/summary 200 205ms
+2026-09-24T02:54:32Z INFO  orders-api GET /orders/summary 200 199ms
+2026-09-24T02:54:40Z INFO  orders-api GET /orders/summary 200 125ms
+2026-09-24T02:54:48Z INFO  orders-api GET /orders/summary 200 230ms
+2026-09-24T02:54:56Z INFO  orders-api GET /orders/summary 200 139ms
+2026-09-24T02:55:04Z INFO  orders-api GET /orders/summary 200 152ms
+2026-09-24T02:55:12Z INFO  orders-api GET /orders/summary 200 113ms
+2026-09-24T02:55:20Z INFO  orders-api GET /orders/summary 200 134ms
+2026-09-24T02:55:28Z INFO  orders-api GET /orders/summary 200 177ms
+2026-09-24T02:55:36Z INFO  orders-api GET /orders/summary 200 232ms
+2026-09-24T02:55:44Z INFO  orders-api GET /orders/summary 200 113ms
+2026-09-24T02:55:52Z INFO  orders-api GET /orders/summary 200 171ms
+2026-09-24T02:56:00Z INFO  orders-api GET /orders/summary 200 151ms
+2026-09-24T02:56:08Z INFO  orders-api GET /orders/summary 200 184ms
+2026-09-24T02:56:16Z INFO  orders-api GET /orders/summary 200 156ms
+2026-09-24T02:56:24Z INFO  orders-api GET /orders/summary 200 235ms
+2026-09-24T02:56:32Z INFO  orders-api GET /orders/summary 200 141ms
+2026-09-24T02:56:40Z INFO  orders-api GET /orders/summary 200 95ms
+2026-09-24T02:56:48Z INFO  orders-api GET /orders/summary 200 195ms
+2026-09-24T02:56:56Z INFO  orders-api GET /orders/summary 200 188ms
+2026-09-24T02:57:04Z INFO  orders-api GET /orders/summary 200 195ms
+2026-09-24T02:57:12Z INFO  orders-api GET /orders/summary 200 224ms
+2026-09-24T02:57:20Z INFO  orders-api GET /orders/summary 200 143ms
+2026-09-24T02:57:28Z INFO  orders-api GET /orders/summary 200 186ms
+2026-09-24T02:57:36Z INFO  orders-api GET /orders/summary 200 159ms
+2026-09-24T02:57:44Z INFO  orders-api GET /orders/summary 200 176ms
+2026-09-24T02:57:52Z INFO  orders-api GET /orders/summary 200 105ms
+2026-09-24T02:58:00Z INFO  orders-api GET /orders/summary 200 217ms
+2026-09-24T02:58:08Z INFO  orders-api GET /orders/summary 200 161ms
+2026-09-24T02:58:16Z INFO  orders-api GET /orders/summary 200 237ms
+2026-09-24T02:58:24Z INFO  orders-api GET /orders/summary 200 182ms
+2026-09-24T02:58:32Z INFO  orders-api GET /orders/summary 200 122ms
+2026-09-24T02:58:40Z INFO  orders-api GET /orders/summary 200 218ms
+2026-09-24T02:58:48Z INFO  orders-api GET /orders/summary 200 225ms
+2026-09-24T02:58:56Z INFO  orders-api GET /orders/summary 200 145ms
+2026-09-24T02:59:04Z INFO  orders-api GET /orders/summary 200 113ms
+2026-09-24T02:59:12Z INFO  orders-api GET /orders/summary 200 159ms
+2026-09-24T02:59:20Z INFO  orders-api GET /orders/summary 200 153ms
+2026-09-24T02:59:28Z INFO  orders-api GET /orders/summary 200 188ms
+2026-09-24T02:59:36Z INFO  orders-api GET /orders/summary 200 192ms
+2026-09-24T02:59:44Z INFO  orders-api GET /orders/summary 200 204ms
+2026-09-24T02:59:52Z INFO  orders-api GET /orders/summary 200 200ms
+2026-09-24T03:00:00Z INFO  orders-api GET /orders/summary 200 169ms
+2026-09-24T03:00:08Z INFO  orders-api GET /orders/summary 200 95ms
+2026-09-24T03:00:16Z INFO  orders-api GET /orders/summary 200 122ms
+2026-09-24T03:00:24Z INFO  orders-api GET /orders/summary 200 98ms
+2026-09-24T03:00:32Z INFO  orders-api GET /orders/summary 200 198ms
+2026-09-24T03:00:40Z INFO  orders-api GET /orders/summary 200 211ms
+2026-09-24T03:00:48Z INFO  orders-api GET /orders/summary 200 240ms
+2026-09-24T03:00:56Z INFO  orders-api GET /orders/summary 200 215ms
+2026-09-24T03:01:04Z INFO  orders-api GET /orders/summary 200 90ms
+2026-09-24T03:01:12Z INFO  orders-api GET /orders/summary 200 108ms
+2026-09-24T03:01:20Z INFO  orders-api GET /orders/summary 200 190ms
+2026-09-24T03:01:28Z INFO  orders-api GET /orders/summary 200 225ms
+2026-09-24T03:01:36Z INFO  orders-api GET /orders/summary 200 209ms
+2026-09-24T03:01:44Z INFO  orders-api GET /orders/summary 200 204ms
+2026-09-24T03:01:52Z INFO  orders-api GET /orders/summary 200 153ms
+2026-09-24T03:02:00Z INFO  orders-api GET /orders/summary 200 117ms
+2026-09-24T03:02:08Z INFO  orders-api GET /orders/summary 200 147ms
+2026-09-24T03:02:16Z INFO  orders-api GET /orders/summary 200 129ms
+2026-09-24T03:02:24Z INFO  orders-api GET /orders/summary 200 128ms
+2026-09-24T03:02:32Z INFO  orders-api GET /orders/summary 200 223ms
+2026-09-24T03:02:40Z INFO  orders-api GET /orders/summary 200 117ms
+2026-09-24T03:02:48Z INFO  orders-api GET /orders/summary 200 207ms
+2026-09-24T03:02:56Z INFO  orders-api GET /orders/summary 200 111ms
+2026-09-24T03:03:04Z INFO  orders-api GET /orders/summary 200 231ms
+2026-09-24T03:03:12Z INFO  orders-api GET /orders/summary 200 100ms
+2026-09-24T03:03:20Z INFO  orders-api GET /orders/summary 200 90ms
+2026-09-24T03:03:28Z INFO  orders-api GET /orders/summary 200 122ms
+2026-09-24T03:03:36Z INFO  orders-api GET /orders/summary 200 149ms
+2026-09-24T03:03:44Z INFO  orders-api GET /orders/summary 200 235ms
+2026-09-24T03:03:52Z INFO  orders-api GET /orders/summary 200 99ms
+2026-09-24T03:04:00Z INFO  orders-api GET /orders/summary 200 167ms
+2026-09-24T03:04:08Z INFO  orders-api GET /orders/summary 200 122ms
+2026-09-24T03:04:16Z INFO  orders-api GET /orders/summary 200 154ms
+2026-09-24T03:04:24Z INFO  orders-api GET /orders/summary 200 225ms
+2026-09-24T03:04:32Z INFO  orders-api GET /orders/summary 200 201ms
+2026-09-24T03:04:40Z INFO  orders-api GET /orders/summary 200 118ms
+2026-09-24T03:04:48Z INFO  orders-api GET /orders/summary 200 115ms
+2026-09-24T03:04:56Z INFO  orders-api GET /orders/summary 200 108ms
+2026-09-24T03:05:04Z INFO  orders-api GET /orders/summary 200 166ms
+2026-09-24T03:05:12Z INFO  orders-api GET /orders/summary 200 224ms
+2026-09-24T03:05:20Z INFO  orders-api GET /orders/summary 200 239ms
+2026-09-24T03:05:28Z INFO  orders-api GET /orders/summary 200 139ms
+2026-09-24T03:05:36Z INFO  orders-api GET /orders/summary 200 189ms
+2026-09-24T03:05:44Z INFO  orders-api GET /orders/summary 200 156ms
+2026-09-24T03:05:52Z INFO  orders-api GET /orders/summary 200 147ms
+2026-09-24T03:06:00Z INFO  orders-api GET /orders/summary 200 90ms
+2026-09-24T03:06:08Z INFO  orders-api GET /orders/summary 200 92ms
+2026-09-24T03:06:16Z INFO  orders-api GET /orders/summary 200 227ms
+2026-09-24T03:06:24Z INFO  orders-api GET /orders/summary 200 167ms
+2026-09-24T03:06:32Z INFO  orders-api GET /orders/summary 200 207ms
+2026-09-24T03:06:40Z INFO  orders-api GET /orders/summary 200 161ms
+2026-09-24T03:06:48Z INFO  orders-api GET /orders/summary 200 170ms
+2026-09-24T03:06:56Z INFO  orders-api GET /orders/summary 200 152ms
+2026-09-24T03:07:04Z INFO  orders-api GET /orders/summary 200 211ms
+2026-09-24T03:07:12Z INFO  orders-api GET /orders/summary 200 224ms
+2026-09-24T03:07:20Z INFO  orders-api GET /orders/summary 200 150ms
+2026-09-24T03:07:28Z INFO  orders-api GET /orders/summary 200 230ms
+2026-09-24T03:07:36Z INFO  orders-api GET /orders/summary 200 153ms
+2026-09-24T03:07:44Z INFO  orders-api GET /orders/summary 200 97ms
+2026-09-24T03:07:52Z INFO  orders-api GET /orders/summary 200 195ms
+2026-09-24T03:08:00Z INFO  orders-api GET /orders/summary 200 168ms
+2026-09-24T03:08:08Z INFO  orders-api GET /orders/summary 200 104ms
+2026-09-24T03:08:16Z INFO  orders-api GET /orders/summary 200 95ms
+2026-09-24T03:08:24Z INFO  orders-api GET /orders/summary 200 139ms
+2026-09-24T03:08:32Z INFO  orders-api GET /orders/summary 200 217ms
+2026-09-24T03:08:40Z INFO  orders-api GET /orders/summary 200 197ms
+2026-09-24T03:08:48Z INFO  orders-api GET /orders/summary 200 110ms
+2026-09-24T03:08:56Z INFO  orders-api GET /orders/summary 200 155ms
+2026-09-24T03:09:04Z INFO  orders-api GET /orders/summary 200 148ms
+2026-09-24T03:09:12Z INFO  orders-api GET /orders/summary 200 198ms
+2026-09-24T03:09:20Z INFO  orders-api GET /orders/summary 200 184ms
+2026-09-24T03:09:28Z INFO  orders-api GET /orders/summary 200 148ms
+2026-09-24T03:09:36Z INFO  orders-api GET /orders/summary 200 216ms
+2026-09-24T03:09:44Z INFO  orders-api GET /orders/summary 200 98ms
+2026-09-24T03:09:52Z INFO  orders-api GET /orders/summary 200 176ms
+2026-09-24T03:10:00Z INFO  orders-api GET /orders/summary 200 197ms
+2026-09-24T03:10:08Z INFO  orders-api GET /orders/summary 200 182ms
+2026-09-24T03:10:16Z INFO  orders-api GET /orders/summary 200 191ms
+2026-09-24T03:10:24Z INFO  orders-api GET /orders/summary 200 140ms
+2026-09-24T03:10:32Z INFO  orders-api GET /orders/summary 200 91ms
+2026-09-24T03:10:40Z INFO  orders-api GET /orders/summary 200 164ms
+2026-09-24T03:10:48Z INFO  orders-api GET /orders/summary 200 219ms
+2026-09-24T03:10:56Z INFO  orders-api GET /orders/summary 200 107ms
+2026-09-24T03:11:04Z INFO  orders-api GET /orders/summary 200 142ms
+2026-09-24T03:11:12Z INFO  orders-api GET /orders/summary 200 216ms
+2026-09-24T03:11:20Z INFO  orders-api GET /orders/summary 200 141ms
+2026-09-24T03:11:28Z INFO  orders-api GET /orders/summary 200 169ms
+2026-09-24T03:11:36Z INFO  orders-api GET /orders/summary 200 139ms
+2026-09-24T03:11:44Z INFO  orders-api GET /orders/summary 200 149ms
+2026-09-24T03:11:52Z INFO  orders-api GET /orders/summary 200 209ms
+2026-09-24T03:12:00Z INFO  orders-api GET /orders/summary 200 146ms
+2026-09-24T03:12:08Z INFO  orders-api GET /orders/summary 200 157ms
+2026-09-24T03:12:16Z INFO  orders-api GET /orders/summary 200 165ms
+2026-09-24T03:12:24Z INFO  orders-api GET /orders/summary 200 117ms
+2026-09-24T03:12:32Z INFO  orders-api GET /orders/summary 200 216ms
+2026-09-24T03:12:40Z INFO  orders-api GET /orders/summary 200 137ms
+2026-09-24T03:12:48Z INFO  orders-api GET /orders/summary 200 147ms
+2026-09-24T03:12:56Z INFO  orders-api GET /orders/summary 200 214ms
+2026-09-24T03:13:04Z INFO  orders-api GET /orders/summary 200 196ms
+2026-09-24T03:13:12Z INFO  orders-api GET /orders/summary 200 104ms
+2026-09-24T03:13:20Z INFO  orders-api GET /orders/summary 200 127ms
+2026-09-24T03:13:28Z INFO  orders-api GET /orders/summary 200 190ms
+2026-09-24T03:13:36Z INFO  orders-api GET /orders/summary 200 103ms
+2026-09-24T03:13:44Z INFO  orders-api GET /orders/summary 200 144ms
+2026-09-24T03:13:52Z INFO  orders-api GET /orders/summary 200 96ms
+2026-09-24T03:14:00Z INFO  orders-api GET /orders/summary 200 126ms
+2026-09-24T03:14:08Z INFO  orders-api GET /orders/summary 200 196ms
+2026-09-24T03:14:16Z INFO  orders-api GET /orders/summary 200 103ms
+2026-09-24T03:14:24Z INFO  orders-api GET /orders/summary 200 105ms
+2026-09-24T03:14:32Z INFO  orders-api GET /orders/summary 200 137ms
+2026-09-24T03:14:40Z INFO  orders-api GET /orders/summary 200 190ms
+2026-09-24T03:14:48Z INFO  orders-api GET /orders/summary 200 205ms
+2026-09-24T03:14:56Z INFO  orders-api GET /orders/summary 200 170ms
+2026-09-24T03:15:04Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 261 times in one request
+2026-09-24T03:15:12Z INFO  orders-api GET /orders/summary 200 2074ms
+2026-09-24T03:15:20Z ERROR orders-api GET /orders/summary 500 4472ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=87)
+2026-09-24T03:15:28Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 212 times in one request
+2026-09-24T03:15:36Z ERROR orders-api GET /orders/summary 500 4771ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=68)
+2026-09-24T03:15:44Z INFO  orders-api GET /orders/summary 200 2079ms
+2026-09-24T03:15:52Z ERROR orders-api GET /orders/summary 500 2246ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=20)
+2026-09-24T03:16:00Z ERROR orders-api GET /orders/summary 500 2130ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=64)
+2026-09-24T03:16:08Z ERROR orders-api GET /orders/summary 500 2306ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=46)
+2026-09-24T03:16:16Z ERROR orders-api GET /orders/summary 500 4948ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=59)
+2026-09-24T03:16:24Z INFO  orders-api GET /orders/summary 200 2285ms
+2026-09-24T03:16:32Z ERROR orders-api GET /orders/summary 500 4688ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=80)
+2026-09-24T03:16:40Z ERROR orders-api GET /orders/summary 500 4018ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=77)
+2026-09-24T03:16:48Z ERROR orders-api GET /orders/summary 500 3291ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=80)
+2026-09-24T03:16:56Z ERROR orders-api GET /orders/summary 500 3482ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=51)
+2026-09-24T03:17:04Z INFO  orders-api GET /orders/summary 200 2228ms
+2026-09-24T03:17:12Z ERROR orders-api GET /orders/summary 500 1942ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=79)
+2026-09-24T03:17:20Z ERROR orders-api GET /orders/summary 500 2053ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=52)
+2026-09-24T03:17:28Z ERROR orders-api GET /orders/summary 500 2057ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=63)
+2026-09-24T03:17:36Z ERROR orders-api GET /orders/summary 500 3172ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=25)
+2026-09-24T03:17:44Z ERROR orders-api GET /orders/summary 500 4735ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=60)
+2026-09-24T03:17:52Z INFO  orders-api GET /orders/summary 200 2009ms
+2026-09-24T03:18:00Z ERROR orders-api GET /orders/summary 500 4895ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=28)
+2026-09-24T03:18:08Z ERROR orders-api GET /orders/summary 500 2757ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=33)
+2026-09-24T03:18:16Z ERROR orders-api GET /orders/summary 500 3707ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=69)
+2026-09-24T03:18:24Z INFO  orders-api GET /orders/summary 200 2280ms
+2026-09-24T03:18:32Z INFO  orders-api GET /orders/summary 200 1671ms
+2026-09-24T03:18:40Z INFO  orders-api GET /orders/summary 200 1774ms
+2026-09-24T03:18:48Z ERROR orders-api GET /orders/summary 500 4824ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=58)
+2026-09-24T03:18:56Z INFO  orders-api GET /orders/summary 200 1709ms
+2026-09-24T03:19:04Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 515 times in one request
+2026-09-24T03:19:12Z INFO  orders-api GET /orders/summary 200 2343ms
+2026-09-24T03:19:20Z ERROR orders-api GET /orders/summary 500 4240ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=30)
+2026-09-24T03:19:28Z ERROR orders-api GET /orders/summary 500 3404ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=40)
+2026-09-24T03:19:36Z ERROR orders-api GET /orders/summary 500 2065ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=24)
+2026-09-24T03:19:44Z ERROR orders-api GET /orders/summary 500 4030ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=61)
+2026-09-24T03:19:52Z ERROR orders-api GET /orders/summary 500 3547ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=33)
+2026-09-24T03:20:00Z INFO  orders-api GET /orders/summary 200 1942ms
+2026-09-24T03:20:08Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 393 times in one request
+2026-09-24T03:20:16Z ERROR orders-api GET /orders/summary 500 3841ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=77)
+2026-09-24T03:20:24Z ERROR orders-api GET /orders/summary 500 2344ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=73)
+2026-09-24T03:20:32Z ERROR orders-api GET /orders/summary 500 4561ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=50)
+2026-09-24T03:20:40Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 860 times in one request
+2026-09-24T03:20:48Z INFO  orders-api GET /orders/summary 200 2001ms
+2026-09-24T03:20:56Z ERROR orders-api GET /orders/summary 500 4121ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=54)
+2026-09-24T03:21:04Z ERROR orders-api GET /orders/summary 500 4823ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=53)
+2026-09-24T03:21:12Z ERROR orders-api GET /orders/summary 500 2813ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=43)
+2026-09-24T03:21:20Z ERROR orders-api GET /orders/summary 500 2428ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=56)
+2026-09-24T03:21:28Z INFO  orders-api GET /orders/summary 200 2584ms
+2026-09-24T03:21:36Z ERROR orders-api GET /orders/summary 500 2065ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=70)
+2026-09-24T03:21:44Z ERROR orders-api GET /orders/summary 500 2807ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=84)
+2026-09-24T03:21:52Z ERROR orders-api GET /orders/summary 500 4460ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=32)
+2026-09-24T03:22:00Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 217 times in one request
+2026-09-24T03:22:08Z ERROR orders-api GET /orders/summary 500 3744ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=49)
+2026-09-24T03:22:16Z INFO  orders-api GET /orders/summary 200 2165ms
+2026-09-24T03:22:24Z ERROR orders-api GET /orders/summary 500 3002ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=49)
+2026-09-24T03:22:32Z ERROR orders-api GET /orders/summary 500 2576ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=44)
+2026-09-24T03:22:40Z INFO  orders-api GET /orders/summary 200 2162ms
+2026-09-24T03:22:48Z ERROR orders-api GET /orders/summary 500 2528ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=77)
+2026-09-24T03:22:56Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 860 times in one request
+2026-09-24T03:23:04Z INFO  orders-api GET /orders/summary 200 1616ms
+2026-09-24T03:23:12Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 814 times in one request
+2026-09-24T03:23:20Z ERROR orders-api GET /orders/summary 500 1953ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=67)
+2026-09-24T03:23:28Z ERROR orders-api GET /orders/summary 500 1980ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=46)
+2026-09-24T03:23:36Z INFO  orders-api GET /orders/summary 200 1478ms
+2026-09-24T03:23:44Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 847 times in one request
+2026-09-24T03:23:52Z INFO  orders-api GET /orders/summary 200 1423ms
+2026-09-24T03:24:00Z INFO  orders-api GET /orders/summary 200 2237ms
+2026-09-24T03:24:08Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 369 times in one request
+2026-09-24T03:24:16Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 259 times in one request
+2026-09-24T03:24:24Z ERROR orders-api GET /orders/summary 500 3830ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=90)
+2026-09-24T03:24:32Z ERROR orders-api GET /orders/summary 500 3471ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=32)
+2026-09-24T03:24:40Z INFO  orders-api GET /orders/summary 200 2526ms
+2026-09-24T03:24:48Z ERROR orders-api GET /orders/summary 500 3987ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=31)
+2026-09-24T03:24:56Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 587 times in one request
+2026-09-24T03:25:04Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 599 times in one request
+2026-09-24T03:25:12Z INFO  orders-api GET /orders/summary 200 2029ms
+2026-09-24T03:25:20Z ERROR orders-api GET /orders/summary 500 2010ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=59)
+2026-09-24T03:25:28Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 545 times in one request
+2026-09-24T03:25:36Z ERROR orders-api GET /orders/summary 500 1874ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=66)
+2026-09-24T03:25:44Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 580 times in one request
+2026-09-24T03:25:52Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 388 times in one request
+2026-09-24T03:26:00Z INFO  orders-api GET /orders/summary 200 2289ms
+2026-09-24T03:26:08Z INFO  orders-api GET /orders/summary 200 2267ms
+2026-09-24T03:26:16Z ERROR orders-api GET /orders/summary 500 2170ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=71)
+2026-09-24T03:26:24Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 553 times in one request
+2026-09-24T03:26:32Z ERROR orders-api GET /orders/summary 500 2465ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=36)
+2026-09-24T03:26:40Z ERROR orders-api GET /orders/summary 500 4059ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=38)
+2026-09-24T03:26:48Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 586 times in one request
+2026-09-24T03:26:56Z ERROR orders-api GET /orders/summary 500 4348ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=67)
+2026-09-24T03:27:04Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 355 times in one request
+2026-09-24T03:27:12Z ERROR orders-api GET /orders/summary 500 2960ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=40)
+2026-09-24T03:27:20Z ERROR orders-api GET /orders/summary 500 2074ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=33)
+2026-09-24T03:27:28Z ERROR orders-api GET /orders/summary 500 4886ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=45)
+2026-09-24T03:27:36Z ERROR orders-api GET /orders/summary 500 1978ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=81)
+2026-09-24T03:27:44Z ERROR orders-api GET /orders/summary 500 4288ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=69)
+2026-09-24T03:27:52Z ERROR orders-api GET /orders/summary 500 4717ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=40)
+2026-09-24T03:28:00Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 407 times in one request
+2026-09-24T03:28:08Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 809 times in one request
+2026-09-24T03:28:16Z INFO  orders-api GET /orders/summary 200 2368ms
+2026-09-24T03:28:24Z ERROR orders-api GET /orders/summary 500 2693ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=25)
+2026-09-24T03:28:32Z ERROR orders-api GET /orders/summary 500 3921ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=40)
+2026-09-24T03:28:40Z ERROR orders-api GET /orders/summary 500 2304ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=39)
+2026-09-24T03:28:48Z ERROR orders-api GET /orders/summary 500 4769ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=44)
+2026-09-24T03:28:56Z ERROR orders-api GET /orders/summary 500 4103ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=24)
+2026-09-24T03:29:04Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 511 times in one request
+2026-09-24T03:29:12Z ERROR orders-api GET /orders/summary 500 4255ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=78)
+2026-09-24T03:29:20Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 822 times in one request
+2026-09-24T03:29:28Z INFO  orders-api GET /orders/summary 200 2260ms
+2026-09-24T03:29:36Z ERROR orders-api GET /orders/summary 500 2820ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=74)
+2026-09-24T03:29:44Z ERROR orders-api GET /orders/summary 500 3305ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=77)
+2026-09-24T03:29:52Z ERROR orders-api GET /orders/summary 500 2532ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=22)
+2026-09-24T03:30:00Z ERROR orders-api GET /orders/summary 500 3804ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=79)
+2026-09-24T03:30:08Z ERROR orders-api GET /orders/summary 500 4927ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=78)
+2026-09-24T03:30:16Z INFO  orders-api GET /orders/summary 200 2369ms
+2026-09-24T03:30:24Z ERROR orders-api GET /orders/summary 500 2074ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=36)
+2026-09-24T03:30:32Z ERROR orders-api GET /orders/summary 500 3296ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=31)
+2026-09-24T03:30:40Z INFO  orders-api GET /orders/summary 200 2432ms
+2026-09-24T03:30:48Z ERROR orders-api GET /orders/summary 500 1966ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=25)
+2026-09-24T03:30:56Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 264 times in one request
+2026-09-24T03:31:04Z INFO  orders-api GET /orders/summary 200 2042ms
+2026-09-24T03:31:12Z INFO  orders-api GET /orders/summary 200 2447ms
+2026-09-24T03:31:20Z ERROR orders-api GET /orders/summary 500 4880ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=84)
+2026-09-24T03:31:28Z INFO  orders-api GET /orders/summary 200 1678ms
+2026-09-24T03:31:36Z ERROR orders-api GET /orders/summary 500 2071ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=34)
+2026-09-24T03:31:44Z ERROR orders-api GET /orders/summary 500 3814ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=56)
+2026-09-24T03:31:52Z INFO  orders-api GET /orders/summary 200 1738ms
+2026-09-24T03:32:00Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 406 times in one request
+2026-09-24T03:32:08Z ERROR orders-api GET /orders/summary 500 3237ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=52)
+2026-09-24T03:32:16Z ERROR orders-api GET /orders/summary 500 4313ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=55)
+2026-09-24T03:32:24Z INFO  orders-api GET /orders/summary 200 2334ms
+2026-09-24T03:32:32Z ERROR orders-api GET /orders/summary 500 3857ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=81)
+2026-09-24T03:32:40Z ERROR orders-api GET /orders/summary 500 2876ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=84)
+2026-09-24T03:32:48Z ERROR orders-api GET /orders/summary 500 3324ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=24)
+2026-09-24T03:32:56Z ERROR orders-api GET /orders/summary 500 3452ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=40)
+2026-09-24T03:33:04Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 464 times in one request
+2026-09-24T03:33:12Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 565 times in one request
+2026-09-24T03:33:20Z ERROR orders-api GET /orders/summary 500 2882ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=34)
+2026-09-24T03:33:28Z INFO  orders-api GET /orders/summary 200 1499ms
+2026-09-24T03:33:36Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 548 times in one request
+2026-09-24T03:33:44Z INFO  orders-api GET /orders/summary 200 2327ms
+2026-09-24T03:33:52Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 773 times in one request
+2026-09-24T03:34:00Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 287 times in one request
+2026-09-24T03:34:08Z ERROR orders-api GET /orders/summary 500 3994ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=70)
+2026-09-24T03:34:16Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 560 times in one request
+2026-09-24T03:34:24Z ERROR orders-api GET /orders/summary 500 3311ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=38)
+2026-09-24T03:34:32Z ERROR orders-api GET /orders/summary 500 4931ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=30)
+2026-09-24T03:34:40Z ERROR orders-api GET /orders/summary 500 2523ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=26)
+2026-09-24T03:34:48Z ERROR orders-api GET /orders/summary 500 3913ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=52)
+2026-09-24T03:34:56Z ERROR orders-api GET /orders/summary 500 4199ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=60)
+2026-09-24T03:35:04Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 214 times in one request
+2026-09-24T03:35:12Z ERROR orders-api GET /orders/summary 500 2991ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=75)
+2026-09-24T03:35:20Z ERROR orders-api GET /orders/summary 500 3291ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=26)
+2026-09-24T03:35:28Z ERROR orders-api GET /orders/summary 500 2730ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=25)
+2026-09-24T03:35:36Z ERROR orders-api GET /orders/summary 500 1810ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=65)
+2026-09-24T03:35:44Z ERROR orders-api GET /orders/summary 500 3942ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=65)
+2026-09-24T03:35:52Z ERROR orders-api GET /orders/summary 500 3492ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=58)
+2026-09-24T03:36:00Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 389 times in one request
+2026-09-24T03:36:08Z ERROR orders-api GET /orders/summary 500 3745ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=40)
+2026-09-24T03:36:16Z ERROR orders-api GET /orders/summary 500 2797ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=39)
+2026-09-24T03:36:24Z ERROR orders-api GET /orders/summary 500 2060ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=38)
+2026-09-24T03:36:32Z INFO  orders-api GET /orders/summary 200 1952ms
+2026-09-24T03:36:40Z ERROR orders-api GET /orders/summary 500 2882ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=21)
+2026-09-24T03:36:48Z ERROR orders-api GET /orders/summary 500 4103ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=64)
+2026-09-24T03:36:56Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 772 times in one request
+2026-09-24T03:37:04Z ERROR orders-api GET /orders/summary 500 3920ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=83)
+2026-09-24T03:37:12Z ERROR orders-api GET /orders/summary 500 1801ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=25)
+2026-09-24T03:37:20Z ERROR orders-api GET /orders/summary 500 1903ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=71)
+2026-09-24T03:37:28Z ERROR orders-api GET /orders/summary 500 2452ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=27)
+2026-09-24T03:37:36Z INFO  orders-api GET /orders/summary 200 1614ms
+2026-09-24T03:37:44Z ERROR orders-api GET /orders/summary 500 4056ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=45)
+2026-09-24T03:37:52Z ERROR orders-api GET /orders/summary 500 2617ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=86)
+2026-09-24T03:38:00Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 699 times in one request
+2026-09-24T03:38:08Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 605 times in one request
+2026-09-24T03:38:16Z INFO  orders-api GET /orders/summary 200 1757ms
+2026-09-24T03:38:24Z ERROR orders-api GET /orders/summary 500 2061ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=58)
+2026-09-24T03:38:32Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 669 times in one request
+2026-09-24T03:38:40Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 186 times in one request
+2026-09-24T03:38:48Z ERROR orders-api GET /orders/summary 500 3588ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=79)
+2026-09-24T03:38:56Z ERROR orders-api GET /orders/summary 500 4485ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=77)
+2026-09-24T03:39:04Z ERROR orders-api GET /orders/summary 500 2231ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=53)
+2026-09-24T03:39:12Z ERROR orders-api GET /orders/summary 500 1958ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=35)
+2026-09-24T03:39:20Z ERROR orders-api GET /orders/summary 500 4870ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=53)
+2026-09-24T03:39:28Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 452 times in one request
+2026-09-24T03:39:36Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 875 times in one request
+2026-09-24T03:39:44Z ERROR orders-api GET /orders/summary 500 3943ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=53)
+2026-09-24T03:39:52Z ERROR orders-api GET /orders/summary 500 2688ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=30)
+2026-09-24T03:40:00Z INFO  orders-api GET /orders/summary 200 1431ms
+2026-09-24T03:40:08Z ERROR orders-api GET /orders/summary 500 2767ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=45)
+2026-09-24T03:40:16Z INFO  orders-api GET /orders/summary 200 2069ms
+2026-09-24T03:40:24Z ERROR orders-api GET /orders/summary 500 3392ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=62)
+2026-09-24T03:40:32Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 568 times in one request
+2026-09-24T03:40:40Z INFO  orders-api GET /orders/summary 200 2498ms
+2026-09-24T03:40:48Z ERROR orders-api GET /orders/summary 500 3973ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=20)
+2026-09-24T03:40:56Z INFO  orders-api GET /orders/summary 200 2295ms
+2026-09-24T03:41:04Z INFO  orders-api GET /orders/summary 200 1878ms
+2026-09-24T03:41:12Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 495 times in one request
+2026-09-24T03:41:20Z INFO  orders-api GET /orders/summary 200 2201ms
+2026-09-24T03:41:28Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 259 times in one request
+2026-09-24T03:41:36Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 355 times in one request
+2026-09-24T03:41:44Z ERROR orders-api GET /orders/summary 500 1910ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=34)
+2026-09-24T03:41:52Z ERROR orders-api GET /orders/summary 500 2462ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=64)
+2026-09-24T03:42:00Z INFO  orders-api GET /orders/summary 200 1458ms
+2026-09-24T03:42:08Z ERROR orders-api GET /orders/summary 500 2366ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=25)
+2026-09-24T03:42:16Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 227 times in one request
+2026-09-24T03:42:24Z ERROR orders-api GET /orders/summary 500 4218ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=66)
+2026-09-24T03:42:32Z ERROR orders-api GET /orders/summary 500 3986ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=28)
+2026-09-24T03:42:40Z INFO  orders-api GET /orders/summary 200 2186ms
+2026-09-24T03:42:48Z ERROR orders-api GET /orders/summary 500 2642ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=46)
+2026-09-24T03:42:56Z ERROR orders-api GET /orders/summary 500 1941ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=31)
+2026-09-24T03:43:04Z INFO  orders-api GET /orders/summary 200 1988ms
+2026-09-24T03:43:12Z ERROR orders-api GET /orders/summary 500 2343ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=32)
+2026-09-24T03:43:20Z INFO  orders-api GET /orders/summary 200 1819ms
+2026-09-24T03:43:28Z ERROR orders-api GET /orders/summary 500 3178ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=74)
+2026-09-24T03:43:36Z ERROR orders-api GET /orders/summary 500 3237ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=52)
+2026-09-24T03:43:44Z INFO  orders-api GET /orders/summary 200 1499ms
+2026-09-24T03:43:52Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 556 times in one request
+2026-09-24T03:44:00Z INFO  orders-api GET /orders/summary 200 2431ms
+2026-09-24T03:44:08Z ERROR orders-api GET /orders/summary 500 2978ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=23)
+2026-09-24T03:44:16Z INFO  orders-api GET /orders/summary 200 1463ms
+2026-09-24T03:44:24Z ERROR orders-api GET /orders/summary 500 4966ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=32)
+2026-09-24T03:44:32Z ERROR orders-api GET /orders/summary 500 4686ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=26)
+2026-09-24T03:44:40Z ERROR orders-api GET /orders/summary 500 2687ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=31)
+2026-09-24T03:44:48Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 474 times in one request
+2026-09-24T03:44:56Z ERROR orders-api GET /orders/summary 500 1805ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=87)
+2026-09-24T03:45:04Z ERROR orders-api GET /orders/summary 500 4921ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=26)
+2026-09-24T03:45:12Z ERROR orders-api GET /orders/summary 500 3810ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=32)
+2026-09-24T03:45:20Z ERROR orders-api GET /orders/summary 500 2555ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=83)
+2026-09-24T03:45:28Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 707 times in one request
+2026-09-24T03:45:36Z ERROR orders-api GET /orders/summary 500 2450ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=56)
+2026-09-24T03:45:44Z INFO  orders-api GET /orders/summary 200 1874ms
+2026-09-24T03:45:52Z ERROR orders-api GET /orders/summary 500 2250ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=30)
+2026-09-24T03:46:00Z ERROR orders-api GET /orders/summary 500 4655ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=33)
+2026-09-24T03:46:08Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 544 times in one request
+2026-09-24T03:46:16Z ERROR orders-api GET /orders/summary 500 3416ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=31)
+2026-09-24T03:46:24Z ERROR orders-api GET /orders/summary 500 4445ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=23)
+2026-09-24T03:46:32Z ERROR orders-api GET /orders/summary 500 3041ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=53)
+2026-09-24T03:46:40Z ERROR orders-api GET /orders/summary 500 4032ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=84)
+2026-09-24T03:46:48Z ERROR orders-api GET /orders/summary 500 4383ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=49)
+2026-09-24T03:46:56Z INFO  orders-api GET /orders/summary 200 1659ms
+2026-09-24T03:47:04Z ERROR orders-api GET /orders/summary 500 4890ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=24)
+2026-09-24T03:47:12Z ERROR orders-api GET /orders/summary 500 3138ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=86)
+2026-09-24T03:47:20Z ERROR orders-api GET /orders/summary 500 3644ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=90)
+2026-09-24T03:47:28Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 353 times in one request
+2026-09-24T03:47:36Z ERROR orders-api GET /orders/summary 500 4622ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=52)
+2026-09-24T03:47:44Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 309 times in one request
+2026-09-24T03:47:52Z ERROR orders-api GET /orders/summary 500 4432ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=50)
+2026-09-24T03:48:00Z ERROR orders-api GET /orders/summary 500 2895ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=58)
+2026-09-24T03:48:08Z INFO  orders-api GET /orders/summary 200 1716ms
+2026-09-24T03:48:16Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 433 times in one request
+2026-09-24T03:48:24Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 797 times in one request
+2026-09-24T03:48:32Z ERROR orders-api GET /orders/summary 500 2459ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=50)
+2026-09-24T03:48:40Z ERROR orders-api GET /orders/summary 500 2575ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=53)
+2026-09-24T03:48:48Z INFO  orders-api GET /orders/summary 200 1608ms
+2026-09-24T03:48:56Z ERROR orders-api GET /orders/summary 500 4494ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=33)
+2026-09-24T03:49:04Z ERROR orders-api GET /orders/summary 500 2418ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=38)
+2026-09-24T03:49:12Z INFO  orders-api GET /orders/summary 200 2009ms
+2026-09-24T03:49:20Z ERROR orders-api GET /orders/summary 500 2603ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=33)
+2026-09-24T03:49:28Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 289 times in one request
+2026-09-24T03:49:36Z ERROR orders-api GET /orders/summary 500 3390ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=79)
+2026-09-24T03:49:44Z ERROR orders-api GET /orders/summary 500 3434ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=75)
+2026-09-24T03:49:52Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 692 times in one request
+2026-09-24T03:50:00Z INFO  orders-api GET /orders/summary 200 2006ms
+2026-09-24T03:50:08Z ERROR orders-api GET /orders/summary 500 2380ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=52)
+2026-09-24T03:50:16Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 594 times in one request
+2026-09-24T03:50:24Z ERROR orders-api GET /orders/summary 500 2792ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=75)
+2026-09-24T03:50:32Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 781 times in one request
+2026-09-24T03:50:40Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 611 times in one request
+2026-09-24T03:50:48Z INFO  orders-api GET /orders/summary 200 2595ms
+2026-09-24T03:50:56Z INFO  orders-api GET /orders/summary 200 1771ms
+2026-09-24T03:51:04Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 644 times in one request
+2026-09-24T03:51:12Z ERROR orders-api GET /orders/summary 500 2864ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=32)
+2026-09-24T03:51:20Z INFO  orders-api GET /orders/summary 200 1896ms
+2026-09-24T03:51:28Z INFO  orders-api GET /orders/summary 200 1720ms
+2026-09-24T03:51:36Z ERROR orders-api GET /orders/summary 500 3534ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=81)
+2026-09-24T03:51:44Z ERROR orders-api GET /orders/summary 500 4345ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=72)
+2026-09-24T03:51:52Z ERROR orders-api GET /orders/summary 500 4507ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=43)
+2026-09-24T03:52:00Z INFO  orders-api GET /orders/summary 200 2071ms
+2026-09-24T03:52:08Z INFO  orders-api GET /orders/summary 200 2196ms
+2026-09-24T03:52:16Z INFO  orders-api GET /orders/summary 200 1617ms
+2026-09-24T03:52:24Z ERROR orders-api GET /orders/summary 500 4025ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=47)
+2026-09-24T03:52:32Z ERROR orders-api GET /orders/summary 500 2618ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=86)
+2026-09-24T03:52:40Z ERROR orders-api GET /orders/summary 500 4153ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=78)
+2026-09-24T03:52:48Z ERROR orders-api GET /orders/summary 500 4738ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=80)
+2026-09-24T03:52:56Z ERROR orders-api GET /orders/summary 500 4418ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=67)
+2026-09-24T03:53:04Z ERROR orders-api GET /orders/summary 500 3480ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=78)
+2026-09-24T03:53:12Z ERROR orders-api GET /orders/summary 500 4603ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=43)
+2026-09-24T03:53:20Z ERROR orders-api GET /orders/summary 500 4924ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=35)
+2026-09-24T03:53:28Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 808 times in one request
+2026-09-24T03:53:36Z ERROR orders-api GET /orders/summary 500 2031ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=52)
+2026-09-24T03:53:44Z ERROR orders-api GET /orders/summary 500 3437ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=27)
+2026-09-24T03:53:52Z ERROR orders-api GET /orders/summary 500 3514ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=73)
+2026-09-24T03:54:00Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 871 times in one request
+2026-09-24T03:54:08Z ERROR orders-api GET /orders/summary 500 2886ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=33)
+2026-09-24T03:54:16Z ERROR orders-api GET /orders/summary 500 4837ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=71)
+2026-09-24T03:54:24Z INFO  orders-api GET /orders/summary 200 2479ms
+2026-09-24T03:54:32Z INFO  orders-api GET /orders/summary 200 2202ms
+2026-09-24T03:54:40Z ERROR orders-api GET /orders/summary 500 2473ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=36)
+2026-09-24T03:54:48Z INFO  orders-api GET /orders/summary 200 1541ms
+2026-09-24T03:54:56Z INFO  orders-api GET /orders/summary 200 1795ms
+2026-09-24T03:55:04Z ERROR orders-api GET /orders/summary 500 4102ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=48)
+2026-09-24T03:55:12Z INFO  orders-api GET /orders/summary 200 1699ms
+2026-09-24T03:55:20Z ERROR orders-api GET /orders/summary 500 4416ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=72)
+2026-09-24T03:55:28Z ERROR orders-api GET /orders/summary 500 3005ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=90)
+2026-09-24T03:55:36Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 660 times in one request
+2026-09-24T03:55:44Z ERROR orders-api GET /orders/summary 500 2743ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=54)
+2026-09-24T03:55:52Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 883 times in one request
+2026-09-24T03:56:00Z ERROR orders-api GET /orders/summary 500 3545ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=43)
+2026-09-24T03:56:08Z ERROR orders-api GET /orders/summary 500 4756ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=55)
+2026-09-24T03:56:16Z ERROR orders-api GET /orders/summary 500 4480ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=58)
+2026-09-24T03:56:24Z ERROR orders-api GET /orders/summary 500 3786ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=74)
+2026-09-24T03:56:32Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 267 times in one request
+2026-09-24T03:56:40Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 551 times in one request
+2026-09-24T03:56:48Z ERROR orders-api GET /orders/summary 500 3041ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=69)
+2026-09-24T03:56:56Z ERROR orders-api GET /orders/summary 500 4112ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=61)
+2026-09-24T03:57:04Z INFO  orders-api GET /orders/summary 200 1687ms
+2026-09-24T03:57:12Z ERROR orders-api GET /orders/summary 500 3213ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=21)
+2026-09-24T03:57:20Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 394 times in one request
+2026-09-24T03:57:28Z INFO  orders-api GET /orders/summary 200 2000ms
+2026-09-24T03:57:36Z ERROR orders-api GET /orders/summary 500 2215ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=38)
+2026-09-24T03:57:44Z INFO  orders-api GET /orders/summary 200 1780ms
+2026-09-24T03:57:52Z INFO  orders-api GET /orders/summary 200 2109ms
+2026-09-24T03:58:00Z INFO  orders-api GET /orders/summary 200 1827ms
+2026-09-24T03:58:08Z INFO  orders-api GET /orders/summary 200 2494ms
+2026-09-24T03:58:16Z ERROR orders-api GET /orders/summary 500 4618ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=31)
+2026-09-24T03:58:24Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 741 times in one request
+2026-09-24T03:58:32Z INFO  orders-api GET /orders/summary 200 2008ms
+2026-09-24T03:58:40Z ERROR orders-api GET /orders/summary 500 4637ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=47)
+2026-09-24T03:58:48Z ERROR orders-api GET /orders/summary 500 4838ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=76)
+2026-09-24T03:58:56Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 299 times in one request
+2026-09-24T03:59:04Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 450 times in one request
+2026-09-24T03:59:12Z ERROR orders-api GET /orders/summary 500 2370ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=80)
+2026-09-24T03:59:20Z ERROR orders-api GET /orders/summary 500 2039ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=81)
+2026-09-24T03:59:28Z ERROR orders-api GET /orders/summary 500 2391ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=82)
+2026-09-24T03:59:36Z ERROR orders-api GET /orders/summary 500 2474ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=89)
+2026-09-24T03:59:44Z WARN  orders-api slow query: SELECT sku, qty FROM line_items WHERE order_id = $1 executed 186 times in one request
+2026-09-24T03:59:52Z ERROR orders-api GET /orders/summary 500 3113ms PoolTimeoutError: could not acquire connection within 2000ms (pool=50/50, waiting=79)
